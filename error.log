@@ -1,0 +1,11 @@
+[2025-09-30 17:25:10] ERRO: Erro de Conexão com o MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+[2025-09-30 17:28:53] ERRO: Erro de Conexão com o MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+[2025-09-30 17:38:04] ERRO: Erro de Conexão com o MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+[2025-09-30 18:05:51] ERRO: Erro de Conexão com o MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+[2025-09-30 18:06:10] ERRO: Erro de Conexão com o MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+[2025-09-30 18:24:11] ERRO: Tentativa de login falhou para o usuário: Carlos
+[2025-09-30 18:25:13] ERRO: Tentativa de login falhou para o usuário: admin
+[2025-09-30 18:26:28] ERRO: Tentativa de login falhou para o usuário: admin
+[2025-09-30 18:26:39] ERRO: Tentativa de login falhou para o usuário: admin
+[2025-09-30 19:17:59] ERRO: Erro de Conexão com o MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+[2025-09-30 19:35:49] ERRO: Erro de Conexão com o MySQL: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
